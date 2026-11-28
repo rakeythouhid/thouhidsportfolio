@@ -102,13 +102,19 @@ export function ProjectVisual({ project }: ProjectVisualProps) {
   const Icon = categoryIconMap[project.category] ?? Globe;
 
   if (project.imageUrl) {
+    const isContain = project.imageFit === 'contain';
     return (
       <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl border border-[#25262B] bg-[#08090B]">
         <img
           src={project.imageUrl}
           alt={project.imageAlt}
           loading="lazy"
-          className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+          decoding="async"
+          className={
+            isContain
+              ? 'h-full w-full object-contain p-1.5 transition-transform duration-500 ease-out group-hover:scale-[1.02]'
+              : 'h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]'
+          }
         />
       </div>
     );

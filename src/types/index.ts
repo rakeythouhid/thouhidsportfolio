@@ -54,9 +54,21 @@ export interface ProjectItem {
   techStack: string[];
   imageUrl: string | null;
   imageAlt: string;
+  imageFit?: 'cover' | 'contain';
   githubUrl: string | null;
   liveDemoUrl: string | null;
   isPlaceholderDetails?: boolean;
+}
+
+export interface AchievementMediaItem {
+  id: string;
+  label: string;
+  caption: string;
+  imageUrl: string;
+  imageAlt: string;
+  fit: 'cover' | 'contain';
+  objectPosition?: string;
+  isCertificate?: boolean;
 }
 
 export interface AchievementItem {
@@ -66,9 +78,11 @@ export interface AchievementItem {
   award: string;
   team: string;
   year: string;
+  dateLabel?: string;
+  projectTitle?: string;
+  prototypeUrl?: string;
   description: string;
-  certificateImageUrl: string | null;
-  certificateAlt: string;
+  media: AchievementMediaItem[];
   verified: boolean;
 }
 

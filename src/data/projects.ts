@@ -24,10 +24,12 @@ export const projectsData: ProjectItem[] = [
       'Detailed feature breakdown and architecture notes pending addition',
     ],
     techStack: ['Hackathon Prototype', 'Tech Stack Placeholder'],
-    imageUrl: null,
-    imageAlt: 'Meghbedh project screenshot placeholder',
+    imageUrl: '/images/meghbedh/award-photo.jpg',
+    imageAlt:
+      'Meghbedh — Team Last Call 1st Runner-up at NASA Space Apps Challenge 2026 Dhaka',
+    imageFit: 'contain',
     githubUrl: null,
-    liveDemoUrl: null,
+    liveDemoUrl: 'https://meghbhed-prototype.vercel.app/',
     isPlaceholderDetails: true,
   },
   {
