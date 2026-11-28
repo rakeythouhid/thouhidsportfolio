@@ -8,9 +8,9 @@ import type { ProfileData } from '@/types';
  * 1. Replace `public/images/profile.png` (or place a file in `src/assets/`)
  * 2. Update `profileImageUrl` below if using a different filename
  *
- * To add your CV:
- * 1. Place your PDF in `public/cv/Md-Thouhidul-Islam-Apurbo-CV.pdf`
- * 2. Set `cvUrl: '/cv/Md-Thouhidul-Islam-Apurbo-CV.pdf'`
+ * To update your CV:
+ * 1. Replace `public/cv/resume.pdf`
+ * 2. Update `cvUrl` below if using a different filename
  */
 export const profileData: ProfileData = {
   eyebrow: "HELLO, I'M",
@@ -24,7 +24,7 @@ export const profileData: ProfileData = {
   location: 'Editable Location',
   university: 'Ahsanullah University of Science and Technology (AUST)',
   department: 'Department of Computer Science and Engineering',
-  cvUrl: null,
+  cvUrl: '/cv/resume.pdf',
   profileImageUrl: '/images/profile.png',
   socials: [
     {

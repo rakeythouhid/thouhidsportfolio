@@ -1,12 +1,9 @@
-import { useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowDownRight, Download, Github, Linkedin } from 'lucide-react';
 import { profileData } from '@/data/profile';
 import { ProfilePhoto } from '@/components/ProfilePhoto';
-import { CvModal } from '@/components/CvModal';
 
 export function Hero() {
-  const [cvModalOpen, setCvModalOpen] = useState(false);
   const shouldReduceMotion = useReducedMotion();
 
   const fadeUp = (delay: number) =>
@@ -17,21 +14,6 @@ export function Hero() {
           animate: { opacity: 1, y: 0 },
           transition: { duration: 0.55, delay, ease: [0.22, 1, 0.36, 1] as const },
         };
-
-  const handleCvClick = () => {
-    if (profileData.cvUrl) {
-      const link = document.createElement('a');
-      link.href = profileData.cvUrl;
-      link.download = 'Md-Thouhidul-Islam-Apurbo-CV.pdf';
-      link.click();
-      return;
-    }
-    setCvModalOpen(true);
-  };
-
-  const scrollToContact = () => {
-    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
-  };
 
   return (
     <section
@@ -93,14 +75,16 @@ export function Hero() {
                 <ArrowDownRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
               </a>
 
-              <button
-                type="button"
-                onClick={handleCvClick}
-                className="inline-flex min-h-[46px] items-center gap-2 rounded-full border border-[#25262B] bg-[#111318] px-6 py-3 text-sm font-medium text-[#F5F5F7] transition-colors duration-200 hover:border-[#3A3D47] hover:bg-[#161920]"
-              >
-                <Download className="h-4 w-4 text-[#8B9DFF]" />
-                <span>Download CV</span>
-              </button>
+              {profileData.cvUrl && (
+                <a
+                  href={profileData.cvUrl}
+                  download="Md-Thouhidul-Islam-Apurbo-CV.pdf"
+                  className="inline-flex min-h-[46px] items-center gap-2 rounded-full border border-[#25262B] bg-[#111318] px-6 py-3 text-sm font-medium text-[#F5F5F7] transition-colors duration-200 hover:border-[#3A3D47] hover:bg-[#161920]"
+                >
+                  <Download className="h-4 w-4 text-[#8B9DFF]" />
+                  <span>Download CV</span>
+                </a>
+              )}
             </motion.div>
 
             {/* Social links */}
@@ -136,12 +120,6 @@ export function Hero() {
           </div>
         </div>
       </div>
-
-      <CvModal
-        isOpen={cvModalOpen}
-        onClose={() => setCvModalOpen(false)}
-        onNavigateContact={scrollToContact}
-      />
     </section>
   );
 }
