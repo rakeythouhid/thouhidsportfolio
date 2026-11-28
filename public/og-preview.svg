@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#08090B" />
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="#111318" stroke="#25262B" stroke-width="2" />
+  <circle cx="1020" cy="140" r="220" fill="#8B9DFF" fill-opacity="0.06" />
+  <text x="110" y="190" fill="#8B9DFF" font-family="Inter, -apple-system, sans-serif" font-size="20" font-weight="600" letter-spacing="4">PORTFOLIO</text>
+  <text x="110" y="275" fill="#F5F5F7" font-family="Inter, -apple-system, sans-serif" font-size="56" font-weight="700">Md. Thouhidul Islam Apurbo</text>
+  <text x="110" y="340" fill="#A1A1AA" font-family="Inter, -apple-system, sans-serif" font-size="30" font-weight="500">Aspiring Software Engineer</text>
+  <text x="110" y="420" fill="#A1A1AA" font-family="Inter, -apple-system, sans-serif" font-size="22">Computer Science &amp; Engineering • Ahsanullah University of Science and Technology (AUST)</text>
+  <rect x="110" y="476" width="240" height="44" rx="22" fill="#08090B" stroke="#25262B" />
+  <text x="138" y="504" fill="#F5F5F7" font-family="JetBrains Mono, monospace" font-size="16">github.com/rakeythouhid</text>
+</svg>
