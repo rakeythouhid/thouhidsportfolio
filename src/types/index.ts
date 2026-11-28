@@ -97,3 +97,13 @@ export interface EducationItem {
   location: string;
   notes: string[];
 }
+
+export interface ResearchPublication {
+  id: string;
+  paperTitle: string;
+  conference: string;
+  year: string;
+  status: string;
+  certificateImageUrl: string;
+  certificateAlt: string;
+}
